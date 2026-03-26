@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f9ff;
+    color: #333;
+}
+
+header {
+    background: #4da3ff;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.logo {
+    height: 90px;
+}
+
+.slogan {
+    margin-top: -5px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: #cfe7ff;
+    padding: 60px;
+    text-align: center;
+}
+
+.content {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.photos img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+footer {
+    background: #4da3ff;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
